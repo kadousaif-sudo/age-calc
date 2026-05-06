@@ -1,0 +1,79 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+main{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(45deg,rgb(45, 45, 111),rgb(59, 59, 149),rgb(12, 124, 162));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   
+}
+section{
+    background-color: white;
+    flex-basis: 300px;
+    flex-grow: 0.3;
+    padding: 25px;
+    border-radius: 4px;
+}
+section h2{
+    text-align: center;
+    text-transform: capitalize;
+}
+
+section .form{
+    background-color: rgb(233, 232, 232);
+    margin-top: 30px;
+    margin-bottom: 30px;
+    padding: 10px;
+    border-radius: 4px;
+}
+section .form label{
+    display: block;
+    text-transform: capitalize;
+}
+
+section .form input{
+    width: 100%;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+section .form input:focus{
+    outline: 1px solid #09c;
+}
+
+section .form button{
+    width: 100%;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border: 0;
+    background-color: #09c;
+    color: white;
+    text-transform: capitalize;
+    border-radius: 5px;
+    cursor: pointer;
+}
+section .date-result p{
+    font-size: 25px;
+}
+section .date-result p span{
+    text-transform: capitalize;
+    font-weight: 500;
+}
+
+section .date-result p strong{
+    font-weight: 900;
+    color: rgb(22, 28, 127);
+}
+
+.hidden{
+    display: none;
+}
